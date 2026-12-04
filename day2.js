@@ -110,3 +110,10 @@ const studentsByCity = cohort.reduce((groups, student) => {
 
 console.log("\n8. Students Grouped by City:")
 console.log(studentsByCity)
+
+const studentLookup = Object.fromEntries(
+  cohort.map((student) => [student.id, student.name])
+)
+
+console.log("\n9. Student Lookup:")
+console.log(studentLookup)
