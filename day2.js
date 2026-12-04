@@ -86,3 +86,27 @@ console.log(studentsWithAverages)
 
 console.log("\nOriginal Cohort:")
 console.log(cohort)
+
+
+// 7. Find the top student
+
+const topStudent = studentsWithAverages.reduce((top, student) => {
+  return student.average > top.average ? student : top
+})
+
+console.log("\n7. Top Student:")
+console.log(topStudent.name)
+console.log(`Average: ${topStudent.average.toFixed(2)}`)
+
+
+const studentsByCity = cohort.reduce((groups, student) => {
+  if (!groups[student.city]) {
+    groups[student.city] = []
+  }
+
+  groups[student.city].push(student.name)
+  return groups
+}, {})
+
+console.log("\n8. Students Grouped by City:")
+console.log(studentsByCity)
