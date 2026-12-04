@@ -134,3 +134,12 @@ shallowCopy.scores.html = 100
 console.log("\n11. Shallow Copy:")
 console.log("Copied student:", shallowCopy)
 console.log("Original student:", cohort[1])
+
+const deepCopy = structuredClone(cohort[2])
+
+deepCopy.city = "Rubavu"
+deepCopy.scores.html = 100
+
+console.log("\n12. Deep Copy:")
+console.log("Copied student:", deepCopy)
+console.log("Original student:", cohort[2])
