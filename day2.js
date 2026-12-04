@@ -70,3 +70,19 @@ console.log("\n5. Student Averages:")
 cohort.forEach((student) => {
   console.log(`${student.name}: ${getAverage(student).toFixed(2)}`)
 })
+
+
+// 6. Create a new array with average properties
+
+const studentsWithAverages = cohort.map((student) => {
+  return {
+    ...student,
+    average: getAverage(student),
+  }
+})
+
+console.log("\n6. Students With Averages:")
+console.log(studentsWithAverages)
+
+console.log("\nOriginal Cohort:")
+console.log(cohort)
