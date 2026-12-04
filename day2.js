@@ -117,3 +117,11 @@ const studentLookup = Object.fromEntries(
 
 console.log("\n9. Student Lookup:")
 console.log(studentLookup)
+
+const copy = cohort[0]
+
+copy.city = "Rubavu"
+
+console.log("\n10. Reference Copy:")
+console.log("Copied student:", copy)
+console.log("Original student:", cohort[0])
