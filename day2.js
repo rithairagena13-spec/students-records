@@ -143,3 +143,19 @@ deepCopy.scores.html = 100
 console.log("\n12. Deep Copy:")
 console.log("Copied student:", deepCopy)
 console.log("Original student:", cohort[2])
+
+function updateScore(student, subject, value) {
+  return {
+    ...student,
+    scores: {
+      ...student.scores,
+      [subject]: value,
+    },
+  }
+}
+
+const updatedStudent = updateScore(cohort[0], "js", 95)
+
+console.log("\n13. Update Student Score:")
+console.log("Updated student:", updatedStudent)
+console.log("Original student:", cohort[0])
