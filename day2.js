@@ -37,3 +37,36 @@ console.log("\n3. Profile Entries:")
 Object.entries(profile).forEach(([key, value]) => {
   console.log(`${key}:`, value)
 })
+
+
+
+// 4. Read a property using a variable key
+
+const propertyName = "city"
+
+console.log("\n4. Reading Property Using Variable Key:")
+console.log(profile[propertyName])
+
+
+// PART 2 — ARRAY OF OBJECTS
+
+const cohort = [
+  { id: 1, name: "Aline", scores: { html: 90, css: 85, js: 70 }, city: "Kigali" },
+  { id: 2, name: "Eric", scores: { html: 70, css: 60, js: 88 }, city: "Huye" },
+  { id: 3, name: "Grace", scores: { html: 95, css: 92, js: 94 }, city: "Kigali" },
+  { id: 4, name: "Jean", scores: { html: 55, css: 65, js: 50 }, city: "Musanze" },
+]
+
+// 5. Calculate student average
+
+function getAverage(student) {
+  const scores = Object.values(student.scores)
+
+  return scores.reduce((total, score) => total + score, 0) / scores.length
+}
+
+console.log("\n5. Student Averages:")
+
+cohort.forEach((student) => {
+  console.log(`${student.name}: ${getAverage(student).toFixed(2)}`)
+})
