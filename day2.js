@@ -125,3 +125,12 @@ copy.city = "Rubavu"
 console.log("\n10. Reference Copy:")
 console.log("Copied student:", copy)
 console.log("Original student:", cohort[0])
+
+const shallowCopy = { ...cohort[1] }
+
+shallowCopy.city = "Rubavu"
+shallowCopy.scores.html = 100
+
+console.log("\n11. Shallow Copy:")
+console.log("Copied student:", shallowCopy)
+console.log("Original student:", cohort[1])
